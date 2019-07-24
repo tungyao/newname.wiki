@@ -1,6 +1,6 @@
 ## 开始
 
-* [准备事项](https://github.com/tungyao/createname/wiki/Getting-Started)
+* 准备事项
     * [特别注意](https://github.com/tungyao/createname/wiki/Particular-Attention)
     * [下载](https://github.com/tungyao/createname/wiki/Download)
 * [API 参考](https://github.com/tungyao/createname/wiki/Api-Reference)
