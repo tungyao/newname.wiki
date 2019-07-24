@@ -1,4 +1,4 @@
-Welcome to the newnamewiki! 
+Welcome to the newname wiki! 
 name
 ``` 
 ________   _______   ___       __   ________   ________  _____ ______   _______      
